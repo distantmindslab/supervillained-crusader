@@ -68,6 +68,9 @@ a:focus-visible { outline: 2px solid var(--band-fuchsia); outline-offset: 2px; }
 .toc a:hover { border-color: var(--band-fuchsia); color: var(--band-fuchsia); }
 
 .copy { display: grid; gap: 1.25rem; min-width: 0; max-width: 44rem; container-type: inline-size; }
+.title-row { display: grid; grid-template-columns: minmax(0, 1fr) clamp(64px, 16vw, 144px); align-items: center; gap: clamp(12px, 3vw, 24px); }
+.title-row h1 { container-type: inline-size; }
+.title-gif { display: block; width: 100%; height: auto; image-rendering: pixelated; }
 h1 { margin: 0; font-family: var(--display); font-weight: 400; line-height: 1.3; display: grid; gap: 0.35em; text-shadow: 3px 3px 0 var(--shadow); }
 /* Sized to the column, so the 14-letter word always fits on a phone. */
 h1 .l1 { font-size: 22px; font-size: min(2.6rem, 6.6cqi); color: var(--band-green); }
@@ -131,7 +134,10 @@ kbd { font: 600 0.75rem var(--mono); background: var(--sunk); color: var(--fg); 
       </nav>
     </div>
     <div class="copy">
-      <h1><span class="l1">SUPERVILLAINED</span><span class="l2">CRUSADER</span></h1>
+      <div class="title-row">
+        <h1><span class="l1">SUPERVILLAINED</span><span class="l2">CRUSADER</span></h1>
+        <img class="title-gif" src="Zampano-Samemala-4.gif" width="1024" height="1536" alt="Animated Zampanò, the Maltese dog">
+      </div>
       <p class="lede">A crazy outsider and bullied funky Maltese dog, with a mind filled-up with medieval history, dreams to be a crusader knight and conquer Constantinople in the 4th crusade, waking then up not to be bullied again.</p>
       <div class="entry" aria-label="Glossary entry">
         <div class="head">SUPERVILLAIN, SUPERVILLAINED</div>
