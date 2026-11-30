@@ -83,7 +83,9 @@ h1 .l2 { font-size: 18px; font-size: min(1.75rem, 4.6cqi); color: var(--band-fuc
 .entry .faded { color: var(--band-dim); }
 .entry .main { color: var(--band-fg); font-weight: 600; }
 .entry .main .lab { color: var(--band-fuchsia); }
-.platforms { margin: 0; font: 500 0.78rem/1.5 var(--mono); color: var(--band-dim); letter-spacing: 0.02em; }
+.android-button { display: inline-flex; align-items: center; justify-content: center; justify-self: start; max-width: 100%; min-height: 52px; padding: 0.85rem 1.5rem; border: 2px solid var(--band-green); border-radius: 4px; background: var(--band-green); color: var(--band); font: 600 1rem/1.4 var(--mono); letter-spacing: 0.04em; text-decoration: none; box-shadow: 4px 4px 0 var(--shadow); }
+.android-button[aria-disabled="true"] { cursor: default; }
+.android-button[href]:hover { background: var(--band-yellow); border-color: var(--band-yellow); }
 
 /* Sections */
 main section { padding-block: 2.25rem; border-bottom: 1px solid var(--line); scroll-margin-top: 1rem; }
@@ -141,7 +143,8 @@ kbd { font: 600 0.75rem var(--mono); background: var(--sunk); color: var(--fg); 
         <p class="sense faded"><span class="lab">a) noun,</span><span>a fictional villain having extraordinary or superhuman powers</span></p>
         <p class="sense main"><span class="lab">b) verb,</span><span>to grow up strong; to get character</span></p>
       </div>
-      <p class="platforms">For Android</p>
+      <!-- Add href with the Android URL and remove role/aria-disabled when the link is ready. -->
+      <a class="android-button" role="link" aria-disabled="true">Android</a>
       </div>
       <img class="title-gif" src="Zampano-Samemala-4.gif" width="1024" height="1536" alt="Animated Zampanò, the Maltese dog">
     </div>
