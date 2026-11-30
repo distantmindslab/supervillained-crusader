@@ -1,0 +1,180 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Supervillained Crusader</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Press+Start+2P&display=swap">
+<style>
+/* Layout: a neon arcade band (title, lede, glossary entry) with a fuchsia rule under it,
+   the cast as a strip of small portraits with names only, the controls, and the band again
+   for the publisher. Palette and type follow the Supervillained Blueprint, plus fuchsia. */
+:root {
+  --bg: #f6f4fa;
+  --surface: #ffffff;
+  --sunk: #eeeaf5;
+  --fg: #1c1430;
+  --muted: #5c5470;
+  --line: #dcd5e8;
+  --accent: #b0136e;
+  --fuchsia: #c218c0;
+  --band: #1a1028;
+  --band-raised: #241838;
+  --band-line: #3d2e58;
+  --band-fg: #f3edff;
+  --band-soft: #d9d0ee;
+  --band-dim: #a79fbd;
+  --band-pink: #ff4fa8;
+  --band-green: #4cf07c;
+  --band-fuchsia: #ff3df5;
+  --band-yellow: #ffe23a;
+  --shadow: #000000;
+  --display: "Press Start 2P", ui-monospace, "Courier New", monospace;
+  --body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #120c1c; --surface: #1b1429; --sunk: #231a35; --fg: #ece6f8; --muted: #a79fbd; --line: #33284a;
+    --accent: #ff5fb4; --fuchsia: #f25cf0;
+    --band: #0b0712; --band-raised: #1a1028; --band-line: #33284a;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #120c1c; --surface: #1b1429; --sunk: #231a35; --fg: #ece6f8; --muted: #a79fbd; --line: #33284a;
+  --accent: #ff5fb4; --fuchsia: #f25cf0;
+  --band: #0b0712; --band-raised: #1a1028; --band-line: #33284a;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--fg); font: 15px/1.6 var(--body); overflow-wrap: break-word; }
+a { color: inherit; }
+.wrap {
+  max-width: 64rem; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+a:focus-visible { outline: 2px solid var(--band-fuchsia); outline-offset: 2px; }
+
+/* The band */
+.band { background: var(--band); color: var(--band-fg); }
+.top { margin-top: calc(-1 * env(safe-area-inset-top, 0px)); padding-top: env(safe-area-inset-top, 0px); border-bottom: 4px solid var(--band-fuchsia); }
+.top .wrap { padding-block: 1.25rem 2.5rem; display: grid; gap: 2rem; }
+.bar { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap; }
+.eyebrow { font: 600 0.75rem/1 var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--band-yellow); text-decoration: none; }
+.toc { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.toc a { color: var(--band-fg); text-decoration: none; font: 500 0.8rem/1 var(--mono); padding: 0.45rem 0.6rem; border: 1px solid var(--band-line); border-radius: 3px; }
+.toc a:hover { border-color: var(--band-fuchsia); color: var(--band-fuchsia); }
+
+.copy { display: grid; gap: 1.25rem; min-width: 0; max-width: 44rem; container-type: inline-size; }
+h1 { margin: 0; font-family: var(--display); font-weight: 400; line-height: 1.3; display: grid; gap: 0.35em; text-shadow: 3px 3px 0 var(--shadow); }
+/* Sized to the column, so the 14-letter word always fits on a phone. */
+h1 .l1 { font-size: 22px; font-size: min(2.6rem, 6.6cqi); color: var(--band-green); }
+h1 .l2 { font-size: 18px; font-size: min(1.75rem, 4.6cqi); color: var(--band-fuchsia); letter-spacing: 0.24em; }
+.lede { margin: 0; max-width: 56ch; color: var(--band-soft); font-size: 1.05rem; text-wrap: pretty; }
+
+.entry { max-width: 34rem; border: 2px solid var(--band-yellow); border-radius: 4px; background: var(--band-raised); padding: 0.75rem 0.9rem; display: grid; gap: 0.3rem; }
+.entry .head { font: 600 0.85rem/1.3 var(--mono); letter-spacing: 0.08em; color: var(--band-yellow); }
+.entry .sense { margin: 0; display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 0 0.6rem; }
+.entry .lab { font: 600 0.78rem/1.9 var(--mono); }
+.entry .faded { color: var(--band-dim); }
+.entry .main { color: var(--band-fg); font-weight: 600; }
+.entry .main .lab { color: var(--band-fuchsia); }
+.platforms { margin: 0; font: 500 0.78rem/1.5 var(--mono); color: var(--band-dim); letter-spacing: 0.02em; }
+
+/* Sections */
+main section { padding-block: 2.25rem; border-bottom: 1px solid var(--line); scroll-margin-top: 1rem; }
+main section:last-child { border-bottom: 0; }
+h2 { margin: 0 0 1.25rem; font: 400 clamp(0.85rem, 2.6vw, 1rem)/1.5 var(--display); color: var(--accent); text-wrap: balance; }
+h2 .tag { display: inline-block; font: 600 0.7rem/1 var(--mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--fuchsia); border: 1px solid var(--fuchsia); border-radius: 3px; padding: 0.3rem 0.4rem; vertical-align: 0.2em; }
+
+/* The cast: eight small portraits, names only (8 to a row, then 4) */
+.cast { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 0.6rem; }
+@media (max-width: 58rem) { .cast { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.who { min-width: 0; margin: 0; background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--fuchsia); border-radius: 4px; padding: 0.45rem 0.45rem 0.5rem; display: grid; gap: 0.45rem; }
+.who .pic { background: var(--sunk); border-radius: 3px; height: 7.5rem; padding: 0.5rem 0.4rem 0.3rem; }
+.who .pic img { display: block; width: 100%; height: 100%; object-fit: contain; object-position: 50% 100%; }
+.who figcaption { font: 600 0.72rem/1.2 var(--mono); letter-spacing: 0.06em; text-align: center; overflow-wrap: anywhere; }
+@media (max-width: 34rem) {
+  .cast { gap: 0.4rem; }
+  .who { padding: 0.3rem 0.3rem 0.4rem; gap: 0.35rem; }
+  .who .pic { height: 5.5rem; padding: 0.35rem 0.25rem 0.2rem; }
+  .who figcaption { font-size: 0.6rem; letter-spacing: 0.02em; }
+}
+@media (max-width: 21rem) { .cast { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Controls */
+.controls { margin: 0; max-width: 42rem; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--fuchsia); border-radius: 4px; padding: 0.3rem 0.9rem; display: grid; grid-template-columns: max-content minmax(0, 1fr); }
+.controls dt, .controls dd { padding: 0.55rem 0; border-top: 1px solid var(--line); }
+.controls dt:first-of-type, .controls dt:first-of-type + dd { border-top: 0; }
+.controls dt { font: 600 0.82rem/1.6 var(--mono); padding-right: 1rem; color: var(--accent); }
+.controls dd { margin: 0; color: var(--muted); }
+kbd { font: 600 0.75rem var(--mono); background: var(--sunk); color: var(--fg); border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 3px; padding: 0 0.3rem; }
+@media (max-width: 26rem) { .controls { grid-template-columns: 1fr; } .controls dt { padding-bottom: 0; } .controls dd { border-top: 0; padding-top: 0.1rem; } }
+
+/* Footer: the band again */
+.foot { border-top: 4px solid var(--band-fuchsia); padding-bottom: env(safe-area-inset-bottom, 0px); margin-bottom: calc(-1 * env(safe-area-inset-bottom, 0px)); }
+.foot .wrap { padding-block: 2rem 2.5rem; display: grid; justify-items: center; gap: 0.75rem; text-align: center; }
+.foot img { width: min(18rem, 100%); height: auto; image-rendering: pixelated; }
+.foot p { margin: 0; font: 500 0.78rem/1.5 var(--mono); color: var(--band-dim); }
+.foot a { color: var(--band-fuchsia); }
+</style>
+
+<header class="band top">
+  <div class="wrap">
+    <div class="bar">
+      <a class="eyebrow" href="https://supervoideditions.com/" target="_blank" rel="noopener">Supervoid Editions</a>
+      <nav class="toc" aria-label="Sections">
+        <a href="#cast">Cast</a>
+        <a href="#controls">Controls</a>
+      </nav>
+    </div>
+    <div class="copy">
+      <h1><span class="l1">SUPERVILLAINED</span><span class="l2">CRUSADER</span></h1>
+      <p class="lede">A crazy outsider and bullied funky Maltese dog, with a mind filled-up with medieval history, dreams to be a crusader knight and conquer Constantinople in the 4th crusade, waking then up not to be bullied again.</p>
+      <div class="entry" aria-label="Glossary entry">
+        <div class="head">SUPERVILLAIN, SUPERVILLAINED</div>
+        <p class="sense faded"><span class="lab">a) noun,</span><span>a fictional villain having extraordinary or superhuman powers</span></p>
+        <p class="sense main"><span class="lab">b) verb,</span><span>to grow up strong; to get character</span></p>
+      </div>
+      <p class="platforms">For Android</p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="cast">
+    <h2><span class="tag">Cast</span></h2>
+    <ul class="cast">
+      <li><figure class="who"><div class="pic"><img src="c-zampano.webp" width="233" height="320" alt="Zampanò, a shaggy ivory Maltese" loading="lazy"></div><figcaption>ZAMPANÒ</figcaption></figure></li>
+      <li><figure class="who"><div class="pic"><img src="c-knight.webp" width="223" height="320" alt="Zampanò in a conical helm, shoulder plates and a mail coat" loading="lazy"></div><figcaption>THE KNIGHT</figcaption></figure></li>
+      <li><figure class="who"><div class="pic"><img src="c-bagnaskiz.webp" width="269" height="320" alt="Bagnaskiz, a grinning fawn pug" loading="lazy"></div><figcaption>BAGNASKIZ</figcaption></figure></li>
+      <li><figure class="who"><div class="pic"><img src="c-sbrimbrulon.webp" width="260" height="320" alt="Sbrimbrulòn, a long-haired tricolour Shih-tzu" loading="lazy"></div><figcaption>SBRIMBRULÒN</figcaption></figure></li>
+      <li><figure class="who"><div class="pic"><img src="c-jack.webp" width="247" height="320" alt="Jack, a black chihuahua" loading="lazy"></div><figcaption>JACK</figcaption></figure></li>
+      <li><figure class="who"><div class="pic"><img src="c-watson.webp" width="264" height="320" alt="Watson, a Jack Russell in a cap with a cigar" loading="lazy"></div><figcaption>WATSON</figcaption></figure></li>
+      <li><figure class="who"><div class="pic"><img src="c-confusione.webp" width="243" height="320" alt="Confusione, a scowling orange tabby cat" loading="lazy"></div><figcaption>CONFUSIONE</figcaption></figure></li>
+      <li><figure class="who"><div class="pic"><img src="c-santina.webp" width="248" height="320" alt="Santina, a white Maltese with a red bow and a red ball" loading="lazy"></div><figcaption>SANTINA</figcaption></figure></li>
+    </ul>
+  </section>
+
+  <section id="controls">
+    <h2><span class="tag">Controls</span></h2>
+    <dl class="controls">
+      <dt>Move</dt><dd>Joystick (drag anywhere), or <kbd>←↑↓→</kbd> / <kbd>WASD</kbd></dd>
+      <dt>RUN</dt><dd>Hold RUN or <kbd>Shift</kbd>; it spends energy</dd>
+      <dt>Action</dt><dd>The round button, renamed per scene (BARK, SNIFF, LOOK, WEEP…), or <kbd>J</kbd> / <kbd>X</kbd></dd>
+      <dt>PEE</dt><dd>In the Green Zone: PEE or <kbd>Space</kbd></dd>
+      <dt>Talk</dt><dd>Tap or <kbd>Enter</kbd>; answers on the choice wheel</dd>
+    </dl>
+  </section>
+</main>
+
+<footer class="band foot">
+  <div class="wrap">
+    <img src="logo.png" alt="You've been supervillained">
+    <p>Supervillained Crusader · <a href="https://supervoideditions.com/" target="_blank" rel="noopener">supervoideditions.com</a></p>
+  </div>
+</footer>
+
+</body></html>
