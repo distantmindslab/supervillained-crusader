@@ -88,6 +88,8 @@ h1 .l2 { font-size: 18px; font-size: min(1.75rem, 4.6cqi); color: var(--band-fuc
 .entry .faded { color: var(--band-dim); }
 .entry .main { color: var(--band-fg); font-weight: 600; }
 .entry .main .lab { color: var(--band-fuchsia); }
+.downloads { display: grid; gap: 0.75rem; }
+.coming-soon { margin: 0; color: var(--band-yellow); font: 600 0.95rem/1.4 var(--mono); letter-spacing: 0.04em; }
 .download-buttons { display: flex; flex-wrap: wrap; gap: 0.75rem; }
 .download-button { display: inline-flex; align-items: center; justify-content: center; max-width: 100%; min-height: 52px; padding: 0.85rem 1.5rem; border: 2px solid var(--band-green); border-radius: 4px; background: var(--band-green); color: var(--band); font: 600 1rem/1.4 var(--mono); letter-spacing: 0.04em; text-decoration: none; box-shadow: 4px 4px 0 var(--shadow); }
 .download-button[aria-disabled="true"] { cursor: default; }
@@ -150,10 +152,13 @@ kbd { font: 600 0.75rem var(--mono); background: var(--sunk); color: var(--fg); 
         <p class="sense faded"><span class="lab">a) noun,</span><span>a fictional villain having extraordinary or superhuman powers</span></p>
         <p class="sense main"><span class="lab">b) verb,</span><span>to grow up strong; to get character</span></p>
       </div>
-      <div class="download-buttons">
-        <!-- Add each platform's href and remove role/aria-disabled when its link is ready. -->
-        <a class="download-button" role="link" aria-disabled="true">Android</a>
-        <a class="download-button" role="link" aria-disabled="true">iOS</a>
+      <div class="downloads">
+        <p class="coming-soon">COMING SOON...</p>
+        <div class="download-buttons">
+          <!-- Add each platform's href and remove role/aria-disabled when its link is ready. -->
+          <a class="download-button" role="link" aria-disabled="true">Android</a>
+          <a class="download-button" role="link" aria-disabled="true">iOS</a>
+        </div>
       </div>
       </div>
       <img class="title-gif" src="Zampano-Samemala-4.gif" width="1024" height="1536" alt="Animated Zampanò, the Maltese dog">
