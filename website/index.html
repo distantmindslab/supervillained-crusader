@@ -27,6 +27,8 @@
   --band-green: #4cf07c;
   --band-fuchsia: #ff3df5;
   --band-yellow: #ffe23a;
+  --band-orange: #ff9a3d;
+  --band-cyan: #3de5ff;
   --shadow: #000000;
   --display: "Press Start 2P", ui-monospace, "Courier New", monospace;
   --body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -66,7 +68,9 @@ a:focus-visible { outline: 2px solid var(--band-fuchsia); outline-offset: 2px; }
 .toc { display: flex; flex-wrap: wrap; gap: 0.4rem; }
 .toc a { color: var(--band-fg); text-decoration: none; font: 500 0.8rem/1 var(--mono); padding: 0.45rem 0.6rem; border: 1px solid var(--band-line); border-radius: 3px; }
 .toc a:hover { border-color: var(--band-fuchsia); color: var(--band-fuchsia); }
-.hero-statement { margin: 0; color: var(--band-yellow); font: italic 500 clamp(1.875rem, 4vw, 3rem)/1.3 var(--body); text-align: center; text-wrap: balance; }
+.hero-statement { margin: 0; font: italic 500 clamp(1.875rem, 4vw, 3rem)/1.3 var(--body); text-align: center; text-wrap: balance; }
+.hero-statement--intro { color: var(--band-orange); }
+.hero-statement--dedication { color: var(--band-cyan); }
 
 .copy { display: grid; gap: 1.25rem; min-width: 0; max-width: 44rem; container-type: inline-size; }
 .hero { display: grid; grid-template-columns: minmax(0, 1fr) min(43.55%, 432px); align-items: center; gap: clamp(12px, 3vw, 24px); }
@@ -136,7 +140,7 @@ kbd { font: 600 0.75rem var(--mono); background: var(--sunk); color: var(--fg); 
         <a href="#controls">Controls</a>
       </nav>
     </div>
-    <p class="hero-statement">Every age has its crusade. Every street has its bully.<br>Sometimes it's the same story...</p>
+    <p class="hero-statement hero-statement--intro">Every age has its crusade. Every street has its bully.<br>Sometimes it's the same story...</p>
     <div class="hero">
       <div class="copy">
         <h1><span class="l1">SUPERVILLAINED</span><span class="l2">CRUSADER</span></h1>
@@ -154,7 +158,7 @@ kbd { font: 600 0.75rem var(--mono); background: var(--sunk); color: var(--fg); 
       </div>
       <img class="title-gif" src="Zampano-Samemala-4.gif" width="1024" height="1536" alt="Animated Zampanò, the Maltese dog">
     </div>
-    <p class="hero-statement">For anyone who was ever the smallest one in the room</p>
+    <p class="hero-statement hero-statement--dedication">For anyone who was ever the smallest one in the room</p>
   </div>
 </header>
 
