@@ -62,15 +62,15 @@ a:focus-visible { outline: 2px solid var(--band-fuchsia); outline-offset: 2px; }
 /* The band */
 .band { background: var(--band); color: var(--band-fg); }
 .top { margin-top: calc(-1 * env(safe-area-inset-top, 0px)); padding-top: env(safe-area-inset-top, 0px); border-bottom: 4px solid var(--band-fuchsia); }
-.top .wrap { padding-block: 1.25rem 2.5rem; display: grid; gap: 2rem; }
+.top .wrap { padding-block: 1.25rem 2.5rem; display: grid; gap: 2rem; container-type: inline-size; }
 .bar { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap; }
 .eyebrow { font: 600 0.75rem/1 var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--band-yellow); text-decoration: none; }
 .toc { display: flex; flex-wrap: wrap; gap: 0.4rem; }
 .toc a { color: var(--band-fg); text-decoration: none; font: 500 0.8rem/1 var(--mono); padding: 0.45rem 0.6rem; border: 1px solid var(--band-line); border-radius: 3px; }
 .toc a:hover { border-color: var(--band-fuchsia); color: var(--band-fuchsia); }
 .hero-statement { margin: 0; min-width: 0; font: 400 calc(clamp(2rem, 4.5vw, 3.5rem) * 2 / 3)/1.5 var(--display); text-align: center; text-wrap: balance; text-shadow: 3px 3px 0 var(--shadow); }
-.hero-statement--intro { color: var(--band-yellow); }
-.hero-statement--dedication { margin-top: 1.5rem; color: var(--band-fuchsia); }
+.hero-statement--intro { color: var(--band-yellow); font-size: min(0.75rem, 1.1cqi); white-space: nowrap; text-shadow: 0.06em 0.06em 0 var(--shadow); }
+.hero-statement--dedication { margin-top: 1.5rem; color: var(--band-fuchsia); font-size: min(clamp(1rem, 2.25vw, 1.5rem), 3.4cqi); white-space: nowrap; text-shadow: 1px 1px 0 var(--shadow); }
 
 .copy { display: grid; gap: 1.25rem; min-width: 0; max-width: 44rem; container-type: inline-size; }
 .hero { display: grid; grid-template-columns: minmax(0, 1fr) min(43.55%, 432px); align-items: center; gap: clamp(12px, 3vw, 24px); }
@@ -127,7 +127,7 @@ kbd { font: 600 0.75rem var(--mono); background: var(--sunk); color: var(--fg); 
 
 /* Footer: the band again */
 .foot { border-top: 4px solid var(--band-fuchsia); padding-bottom: env(safe-area-inset-bottom, 0px); margin-bottom: calc(-1 * env(safe-area-inset-bottom, 0px)); }
-.foot .wrap { padding-block: 2rem 2.5rem; display: grid; justify-items: center; gap: 0.75rem; text-align: center; }
+.foot .wrap { padding-block: 2rem 2.5rem; display: grid; justify-items: center; gap: 0.75rem; text-align: center; container-type: inline-size; }
 .foot img { width: min(18rem, 100%); height: auto; image-rendering: pixelated; }
 .foot p:not(.hero-statement) { margin: 0; font: 500 0.78rem/1.5 var(--mono); color: var(--band-dim); }
 .foot a { color: var(--band-fuchsia); }
@@ -142,7 +142,7 @@ kbd { font: 600 0.75rem var(--mono); background: var(--sunk); color: var(--fg); 
         <a href="#controls">Controls</a>
       </nav>
     </div>
-    <p class="hero-statement hero-statement--intro">Every age has its crusade. Every street has its bully.<br>Sometimes it's the same story...</p>
+    <p class="hero-statement hero-statement--intro">Every age has its crusade. Every street has its bully. Sometimes it's the same story...</p>
     <div class="hero">
       <div class="copy">
         <h1><span class="l1">SUPERVILLAINED</span><span class="l2">CRUSADER</span></h1>
@@ -197,7 +197,7 @@ kbd { font: 600 0.75rem var(--mono); background: var(--sunk); color: var(--fg); 
   <div class="wrap">
     <img src="logo.png" alt="You've been supervillained">
     <p>Supervillained Crusader · <a href="https://supervoideditions.com/" target="_blank" rel="noopener">supervoideditions.com</a></p>
-    <p class="hero-statement hero-statement--dedication">For anyone who was ever the smallest one in the room</p>
+    <p class="hero-statement hero-statement--dedication">For anyone who was ever<br>the smallest one in the room</p>
   </div>
 </footer>
 
