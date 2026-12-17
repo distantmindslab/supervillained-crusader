@@ -68,9 +68,9 @@ a:focus-visible { outline: 2px solid var(--band-fuchsia); outline-offset: 2px; }
 .toc { display: flex; flex-wrap: wrap; gap: 0.4rem; }
 .toc a { color: var(--band-fg); text-decoration: none; font: 500 0.8rem/1 var(--mono); padding: 0.45rem 0.6rem; border: 1px solid var(--band-line); border-radius: 3px; }
 .toc a:hover { border-color: var(--band-fuchsia); color: var(--band-fuchsia); }
-.hero-statement { margin: 0; font: italic 500 clamp(1.875rem, 4vw, 3rem)/1.3 var(--body); text-align: center; text-wrap: balance; }
-.hero-statement--intro { color: var(--band-orange); }
-.hero-statement--dedication { margin-top: 1.5rem; color: var(--band-cyan); }
+.hero-statement { margin: 0; min-width: 0; font: 400 clamp(2rem, 4.5vw, 3.5rem)/1.5 var(--display); text-align: center; text-wrap: balance; text-shadow: 3px 3px 0 var(--shadow); }
+.hero-statement--intro { color: var(--band-yellow); }
+.hero-statement--dedication { margin-top: 1.5rem; color: var(--band-fuchsia); }
 
 .copy { display: grid; gap: 1.25rem; min-width: 0; max-width: 44rem; container-type: inline-size; }
 .hero { display: grid; grid-template-columns: minmax(0, 1fr) min(43.55%, 432px); align-items: center; gap: clamp(12px, 3vw, 24px); }
